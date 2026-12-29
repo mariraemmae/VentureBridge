@@ -3,1805 +3,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calbre Financial | Capital. Strategy. Ownership.</title>
-<meta name="description" content="Calbre Financial is a proposed investment and business finance company focused on businesses, ventures, intellectual property and strategic opportunities.">
-
+<title>Crescent Business Hub | Private Deal &amp; Capital Introductions</title>
+<meta name="description" content="Crescent Business Hub connects vetted businesses, agricultural ventures, and intellectual property owners with private investors and strategic partners.">
 <style>
-:root {
-  --navy:#101D32;
-  --navy2:#192B45;
-  --gold:#C5A66B;
-  --cream:#F5F3ED;
-  --white:#FFFFFF;
-  --muted:#AEB9C8;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--navy);
-  line-height:1.6;
-}
-header {
-  background:var(--navy);
-  color:white;
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:10;
-  border-bottom:1px solid #34445b;
-}
-.logo {
-  font-size:23px;
-  font-weight:800;
-  letter-spacing:3px;
-}
-.logo span {
-  display:block;
-  font-size:10px;
-  color:var(--gold);
-  letter-spacing:5px;
-  font-weight:normal;
-}
-nav {display:flex;gap:22px}
-nav a {
-  color:white;
-  text-decoration:none;
-  font-size:13px;
-}
-nav a:hover {color:var(--gold)}
-.menu {
-  display:none;
-  background:none;
-  color:white;
-  border:0;
-  font-size:25px;
-}
-.hero {
-  min-height:570px;
-  padding:100px 8%;
-  background:linear-gradient(115deg,#101D32,#263C59);
-  color:white;
-  display:flex;
-  align-items:center;
-}
-.hero-content {max-width:750px}
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:12px;
-  font-weight:bold;
-}
-h1 {
-  font-family:Georgia,serif;
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.08;
-  margin:25px 0;
-  font-weight:normal;
-}
-.hero p {
-  max-width:600px;
-  color:#D1D9E4;
-  font-size:17px;
-  margin-bottom:30px;
-}
-.btn {
-  display:inline-block;
-  padding:14px 24px;
-  background:var(--gold);
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
-  font-size:13px;
-  border:1px solid var(--gold);
-}
-.btn.outline {
-  background:transparent;
-  color:white;
-  margin-left:10px;
-}
-section {padding:85px 8%}
-.section-heading {
-  max-width:700px;
-  margin-bottom:40px;
-}
-.section-heading h2 {
-  font-family:Georgia,serif;
-  font-size:38px;
-  font-weight:normal;
-  margin:12px 0;
-}
-.section-heading p {color:#657184}
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
-}
-.about-panel {
-  background:var(--navy);
-  color:white;
-  padding:40px;
-  min-height:300px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-.about-panel h3 {
-  color:var(--gold);
-  font-family:Georgia,serif;
-  font-size:29px;
-  margin-bottom:15px;
-  font-weight:normal;
-}
-.about-copy p {margin:15px 0;color:#566275}
-.services {background:#EAE8E0}
-.cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.card {
-  background:white;
-  padding:30px 25px;
-  border-top:3px solid var(--gold);
-  min-height:225px;
-}
-.card .number {
-  color:var(--gold);
-  font-size:13px;
-  letter-spacing:2px;
-}
-.card h3 {margin:16px 0;font-size:19px}
-.card p {font-size:14px;color:#657184}
-.approach {
-  background:var(--navy);
-  color:white;
-}
-.approach .section-heading p {color:var(--muted)}
-.steps {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
-.step {
-  padding:25px;
-  border-left:1px solid var(--gold);
-}
-.step h3 {color:var(--gold);margin-bottom:10px}
-.step p {font-size:14px;color:#C2CBD7}
-.opportunities {background:white}
-.demo {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.demo-card {
-  padding:28px;
-  background:var(--cream);
-  border:1px solid #E2DFD5;
-}
-.demo-card small {
-  color:#987C48;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-.demo-card h3 {margin:14px 0}
-.demo-card p {font-size:14px;color:#657184}
-.contact {
-  background:#EAE8E0;
-}
-.contact-inner {
-  max-width:750px;
-}
-.contact-inner p {color:#657184;margin:15px 0 25px}
-.contact a {color:var(--navy)}
-footer {
-  background:#0B1525;
-  color:#AEB9C8;
-  padding:45px 8%;
-  font-size:12px;
-}
-.footer-top {
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
-  margin-bottom:25px;
-}
-.footer-brand {color:white;font-size:20px;letter-spacing:3px}
-.disclaimer {
-  border-top:1px solid #34445b;
-  padding-top:20px;
-  margin-top:20px;
-  max-width:900px;
-}
-@media(max-width:750px) {
-  nav {
-    display:none;
-    position:absolute;
-    top:65px;
-    left:0;
-    right:0;
-    padding:25px;
-    background:var(--navy);
-    flex-direction:column;
-  }
-  nav.open {display:flex}
-  .menu {display:block}
-  .about,.cards,.steps,.demo {grid-template-columns:1fr}
-  section {padding:65px 7%}
-  .hero {padding:85px 7%;min-height:520px}
-  .btn.outline {margin:12px 0 0}
-  .section-heading h2 {font-size:32px}
-}
+  :root { --navy:#0F172A; --slate:#1E293B; --gold:#C5A66B; --cream:#F8FAFC; --muted:#64748B; --green:#15803D; --red:#B91C1C; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--cream); color:var(--navy); line-height:1.6; }
+  header { background:var(--navy); color:white; padding:18px 7%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #334155; }
+  .logo { font-size:19px; font-weight:800; letter-spacing:2.5px; }
+  .logo span { display:block; font-size:9px; color:var(--gold); letter-spacing:3.5px; font-weight:normal; margin-top:2px; }
+  nav { display:flex; gap:20px; }
+  nav a { color:#CBD5E1; text-decoration:none; font-size:13px; }
+  nav a:hover { color:var(--gold); }
+  .hero { background:linear-gradient(125deg, #0F172A, #1E293B); color:white; padding:80px 7%; }
+  .hero-inner { max-width:740px; }
+  .eyebrow { color:var(--gold); font-size:11px; letter-spacing:3px; font-weight:bold; text-transform:uppercase; }
+  h1 { font-family:Georgia, serif; font-size:clamp(34px, 5vw, 54px); line-height:1.12; margin:16px 0 20px; font-weight:normal; }
+  .hero p { color:#CBD5E1; font-size:16px; max-width:580px; margin-bottom:30px; }
+  .cta-group { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-block; padding:13px 22px; background:var(--gold); color:var(--navy); text-decoration:none; font-weight:bold; font-size:13px; border-radius:4px; border:1px solid var(--gold); cursor:pointer; }
+  .btn.outline { background:transparent; color:white; }
+  .btn.dark { background:var(--navy); color:white; border-color:var(--navy); }
+  .btn.sm { padding:8px 14px; font-size:12px; }
+  section { padding:60px 7%; max-width:1150px; margin:auto; }
+  .section-head { max-width:650px; margin-bottom:32px; }
+  .section-head h2 { font-family:Georgia, serif; font-size:30px; font-weight:normal; margin:8px 0; }
+  .section-head p { color:var(--muted); font-size:15px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:20px; }
+  .card { background:white; padding:24px; border-radius:6px; border-top:3px solid var(--gold); box-shadow:0 2px 10px rgba(0,0,0,0.04); display:flex; flex-direction:column; justify-content:space-between; }
+  .card small { color:#987C48; font-weight:bold; letter-spacing:2px; font-size:11px; text-transform:uppercase; }
+  .card h3 { margin:10px 0; font-size:18px; }
+  .card p { color:var(--muted); font-size:14px; margin-bottom:14px; }
+  .deal-meta { background:#F1F5F9; padding:10px 12px; border-radius:4px; font-size:13px; font-weight:bold; color:var(--navy); margin-bottom:14px; display:flex; justify-content:space-between; }
+  .process { background:var(--navy); color:white; max-width:100%; }
+  .process-inner { max-width:1150px; margin:auto; }
+  .process .section-head p { color:#94A3B8; }
+  .step-box { border-left:2px solid var(--gold); padding:10px 0 10px 20px; }
+  .step-box h3 { color:var(--gold); font-size:17px; margin-bottom:8px; }
+  .step-box p { color:#CBD5E1; font-size:14px; }
+  footer { background:#090F1D; color:#94A3B8; padding:40px 7%; font-size:12px; }
+  .footer-inner { max-width:1150px; margin:auto; }
+  .footer-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+  .disclaimer { border-top:1px solid #1E293B; padding-top:18px; margin-top:18px; line-height:1.5; }
+  /* Modals */
+  .modal-bg { display:none; position:fixed; inset:0; background:rgba(15,23,42,0.88); z-index:999; padding:16px; overflow-y:auto; }
+  .modal-box { background:white; max-width:600px; margin:25px auto; padding:26px; border-radius:8px; border-top:4px solid var(--gold); }
+  .modal-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; gap:10px; }
+  .modal-box input[type="text"], .modal-box input[type="password"], .modal-box select, .modal-box textarea { width:100%; padding:10px; margin:5px 0 12px; border:1px solid #CBD5E1; border-radius:4px; font-size:14px; }
+  .q-card { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:6px; padding:14px; margin-bottom:12px; }
+  .q-card p { font-size:13.5px; font-weight:bold; margin-bottom:8px; color:var(--navy); }
+  .q-opts { display:flex; gap:14px; font-size:13px; }
+  .q-opts label { display:flex; align-items:center; gap:6px; cursor:pointer; }
+  .result-box { padding:16px; border-radius:6px; margin-top:14px; display:none; font-size:14px; }
+  .result-pass { background:#F0FDF4; border:1px solid #86EFAC; color:#14532D; }
+  .result-fail { background:#FEF2F2; border:1px solid #FECACA; color:#7F1D1D; }
+  .admin-item { display:flex; justify-content:space-between; align-items:center; padding:10px; background:#F8FAFC; border:1px solid #E2E8F0; border-radius:4px; margin-bottom:8px; font-size:13px; }
+  @media(max-width:650px) { nav { display:none; } .hero { padding:60px 6%; } }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">
-    CALBRE
-    <span>FINANCIAL</span>
-  </div>
-  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navigation">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#focus" onclick="closeMenu()">Our Focus</a>
-    <a href="#approach" onclick="closeMenu()">Our Approach</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
+  <div class="logo">CRESCENT<span>BUSINESS HUB</span></div>
+  <nav>
+    <a href="#deals">Deal Room</a>
+    <a href="#sectors">Sectors</a>
+    <a href="#how">Protocol</a>
+    <a href="#submit">Submit</a>
   </nav>
 </header>
 
-<main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">CALBRE FINANCIAL</div>
-    <h1>Capital for what comes next.</h1>
-    <p>
-      A vision for a financial company built around identifying
-      opportunities, supporting ambitious ideas and acquiring
-      valuable business assets.
-    </p>
-    <a class="btn" href="#about">Discover Calbre</a>
-    <a class="btn outline" href="#focus">Explore Our Focus</a>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Private Deal Introductions</div>
+    <h1>Connecting vetted ventures with strategic capital.</h1>
+    <p>Crescent Business Hub introduces qualified private investors to high-potential businesses, commercial agriculture projects, and intellectual property opportunities across Southern Africa.</p>
+    <div class="cta-group">
+      <button class="btn" onclick="openQuiz()">Submit a Project / Raise Capital</button>
+      <a class="btn outline" href="https://tally.so" target="_blank">Register as an Investor</a>
+    </div>
   </div>
+</div>
+
+<section id="deals">
+  <div class="section-head">
+    <div class="eyebrow">Current Deal Room</div>
+    <h2>Active blind opportunities.</h2>
+    <p>Identities remain confidential until an investor registers and a standard Non-Circumvention Agreement is executed.</p>
+  </div>
+  <div class="grid" id="dealGrid"></div>
 </section>
 
-<section id="about">
-  <div class="about">
-    <div class="about-copy">
-      <div class="eyebrow">WHO WE ARE</div>
-      <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-        Beyond traditional finance.
-      </h2>
-      <p>
-        Calbre Financial is a proposed investment and business
-        finance company designed to connect capital with
-        commercially promising opportunities.
-      </p>
-      <p>
-        Our long-term vision is to participate in the growth
-        of businesses, support innovation, acquire intellectual
-        property rights and build a diversified portfolio
-        of valuable assets.
-      </p>
-    </div>
-    <div class="about-panel">
-      <h3>Our philosophy</h3>
-      <p>
-        We believe that capital should do more than change hands.
-        It should help create businesses, develop ideas,
-        unlock value and build lasting ownership.
-      </p>
-    </div>
+<section id="sectors" style="padding-top:10px;">
+  <div class="section-head">
+    <div class="eyebrow">Focus Sectors</div>
+    <h2>Opportunities we introduce.</h2>
+    <p>Every submission goes through our 5-point funding readiness check before being shared with matching private investors.</p>
   </div>
-</section>
-
-<section class="services" id="focus">
-  <div class="section-heading">
-    <div class="eyebrow">OUR AREAS OF INTEREST</div>
-    <h2>A broad investment vision.</h2>
-    <p>
-      Our proposed business model spans several areas of
-      business finance, ownership and intellectual property.
-    </p>
-  </div>
-
-  <div class="cards">
-    <article class="card">
-      <div class="number">01 / CAPITAL</div>
-      <h3>Business Financing</h3>
-      <p>Providing structured funding solutions to qualifying businesses and commercial projects.</p>
-    </article>
-    <article class="card">
-      <div class="number">02 / INNOVATION</div>
-      <h3>Ventures & Startups</h3>
-      <p>Exploring opportunities in emerging companies, inventions and innovative business ideas.</p>
-    </article>
-    <article class="card">
-      <div class="number">03 / OWNERSHIP</div>
-      <h3>Equity Investments</h3>
-      <p>Building ownership interests in businesses with long-term growth potential.</p>
-    </article>
-    <article class="card">
-      <div class="number">04 / INTELLECTUAL PROPERTY</div>
-      <h3>Royalties & Rights</h3>
-      <p>Exploring acquisitions of royalty streams, licensing rights and intellectual property.</p>
-    </article>
-    <article class="card">
-      <div class="number">05 / ENTERTAINMENT</div>
-      <h3>Film & Media Finance</h3>
-      <p>Exploring financing opportunities in films, entertainment and creative productions.</p>
-    </article>
-    <article class="card">
-      <div class="number">06 / ASSETS</div>
-      <h3>Strategic Acquisitions</h3>
-      <p>Identifying businesses and assets that could contribute to a diversified portfolio.</p>
-    </article>
-  </div>
-</section>
-
-<section class="approach" id="approach">
-  <div class="section-heading">
-    <div class="eyebrow">OUR APPROACH</div>
-    <h2>From opportunity to ownership.</h2>
-    <p>
-      A disciplined approach to evaluating and developing
-      potential business opportunities.
-    </p>
-  </div>
-  <div class="steps">
-    <div class="step">
-      <h3>01. Identify</h3>
-      <p>Discover businesses, projects, ideas and assets with commercial potential.</p>
+  <div class="grid">
+    <div class="card">
+      <div>
+        <small>01 / ENTERPRISE</small>
+        <h3>Operating Businesses</h3>
+        <p>Established SMEs and revenue-generating companies seeking expansion capital, equipment financing, or joint-venture partners.</p>
+      </div>
     </div>
-    <div class="step">
-      <h3>02. Evaluate</h3>
-      <p>Assess the opportunity, financial model, risks and potential value.</p>
+    <div class="card">
+      <div>
+        <small>02 / AGRIBUSINESS</small>
+        <h3>Commercial Agriculture</h3>
+        <p>Crop production, livestock, processing, and export supply contracts with verified land tenure and offtake demand.</p>
+      </div>
     </div>
-    <div class="step">
-      <h3>03. Participate</h3>
-      <p>Explore appropriate financing, partnerships, acquisitions or ownership structures.</p>
+    <div class="card">
+      <div>
+        <small>03 / INNOVATION &amp; IP</small>
+        <h3>Ventures &amp; Licensing</h3>
+        <p>Scalable software, patents, and creative intellectual property seeking seed backing or commercial licensing partners.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="opportunities" id="opportunities">
-  <div class="section-heading">
-    <div class="eyebrow">ILLUSTRATIVE PORTFOLIO</div>
-    <h2>Areas we may explore.</h2>
-    <p>These are fictional examples for website demonstration purposes, not live investment opportunities.</p>
-  </div>
-  <div class="demo">
-    <article class="demo-card">
-      <small>DEMO PROJECT 01</small>
-      <h3>Agricultural Enterprise</h3>
-      <p>A hypothetical opportunity involving agricultural production, processing and distribution.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 02</small>
-      <h3>Technology Venture</h3>
-      <p>A hypothetical early-stage technology company developing a commercial product.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 03</small>
-      <h3>Creative Rights</h3>
-      <p>A hypothetical intellectual property acquisition and licensing opportunity.</p>
-    </article>
-  </div>
-</section>
+<div class="process" id="how">
+  <section class="process-inner">
+    <div class="section-head">
+      <div class="eyebrow">Introduction Protocol</div>
+      <h2>Simple, transparent deal flow.</h2>
+      <p>We act strictly as an independent deal introducer—never holding client money or managing funds.</p>
+    </div>
+    <div class="grid">
+      <div class="step-box">
+        <h3>1. 5-Point Readiness Screen</h3>
+        <p>Founders complete our 5-point eligibility assessment. Projects scoring 4/5 or 5/5 qualify for full deal onboarding.</p>
+      </div>
+      <div class="step-box">
+        <h3>2. Direct Introduction</h3>
+        <p>When a project matches an investor's criteria, we facilitate a direct introduction after signing a standard Non-Circumvention &amp; Fee Agreement.</p>
+      </div>
+      <div class="step-box">
+        <h3>3. Direct Settlement</h3>
+        <p>Parties negotiate and transfer investment funds directly through their own legal counsel and banks. Our 3%–5% introduction fee applies only upon closing.</p>
+      </div>
+    </div>
+  </section>
+</div>
 
-<section class="contact" id="contact">
-  <div class="contact-inner">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-      Let's explore possibilities.
-    </h2>
-    <p>
-      Calbre Financial is currently a developing business concept.
-      This website is a demonstration of its proposed identity
-      and direction. No investment applications or funding
-      commitments are currently being accepted.
-    </p>
-    <a class="btn" href="mailto:info@calbre.example">Contact information coming soon</a>
+<section id="submit" style="text-align:center;">
+  <div class="section-head" style="margin:0 auto 28px;">
+    <div class="eyebrow">Get Started</div>
+    <h2>Ready to connect?</h2>
+    <p>Businesses must pass our 5-point readiness check (minimum score 4/5) before submitting full deal documents.</p>
+  </div>
+  <div class="cta-group" style="justify-content:center;">
+    <button class="btn" onclick="openQuiz()">Start 5-Point Business Assessment</button>
+    <a class="btn dark" href="https://tally.so" target="_blank">Investor Mandate Registration</a>
   </div>
 </section>
-</main>
 
 <footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand">CALBRE</div>
-      <div style="color:#C5A66B;letter-spacing:4px;font-size:10px">FINANCIAL</div>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><strong>CRESCENT BUSINESS HUB</strong> — Private Deal-Introduction Network</div>
+      <a href="#admin" onclick="openAdmin();return false;" style="color:#475569;text-decoration:none;font-size:11px;">Admin</a>
     </div>
-    <div>Capital. Strategy. Ownership.</div>
+    <div class="disclaimer">
+      <strong>Important Regulatory Notice:</strong> Crescent Business Hub operates strictly as an independent business-introduction and lead-generation platform. Crescent Business Hub is not a licensed bank, investment manager, securities dealer, or financial advisor regulated by the Securities and Exchange Commission of Zimbabwe (SECZ) or the Reserve Bank of Zimbabwe (RBZ). We do not hold, pool, or manage investor funds, nor do we offer public securities or guarantee investment returns. All due diligence, legal structuring, and capital transfers occur directly between the participating parties.
+    </div>
   </div>
-  <div class="disclaimer">
-    <strong>Important notice:</strong>
-    Calbre Financial is a proposed business concept and
-    is not represented as a licensed financial institution,
-    investment manager or securities dealer. This website
-    is for informational and demonstration purposes only.
-    Nothing on this website constitutes an offer to sell
-    securities, an invitation to invest, financial advice
-    or a promise of returns. Any future regulated activities
-    will be subject to applicable laws, authorisations
-    and regulatory requirements.
-  </div>
-  <p style="margin-top:22px">© <span id="year"></span> Calbre Financial. All rights reserved.</p>
 </footer>
 
+<!-- 5-POINT BUSINESS SCREENING QUESTIONNAIRE MODAL -->
+<div id="quizModal" class="modal-bg">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">Step 1 of 2 • Eligibility Check</div>
+        <h3 style="font-size:20px;">5-Point Funding Readiness Questionnaire</h3>
+      </div>
+      <button class="btn sm dark" onclick="closeQuiz()">Close</button>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">Each verified requirement earns <strong>1 point</strong>. Businesses scoring <strong>4 or 5 points</strong> pass and qualify for investor introductions.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <div>
+        <label style="font-size:12px;font-weight:bold;">Business / Project Name *</label>
+        <input type="text" id="qBiz" placeholder="e.g. GreenField Farms Pvt Ltd">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:bold;">Capital Requested (USD) *</label>
+        <input type="text" id="qAmount" placeholder="e.g. $25,000">
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p>1. Legal Registration &amp; Identity: Is your business formally registered (Certificate of Incorporation, CR14/CR6, or registered entity) with verifiable founder IDs?</p>
+      <div class="q-opts">
+        <label><input type="radio" name="q1" value="1"> Yes (1 pt)</label>
+        <label><input type="radio" name="q1" value="0"> No (0 pts)</label>
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p>2. Commercial Traction or Offtake: Do you have existing revenue, active buyer orders/offtake contracts, or operational assets/land in place?</p>
+      <div class="q-opts">
+        <label><input type="radio" name="q2" value="1"> Yes (1 pt)</label>
+        <label><input type="radio" name="q2" value="0"> No (0 pts)</label>
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p>3. Clear Use of Funds &amp; Return Plan: Do you have an itemized USD budget and a clear investor return/repayment structure?</p>
+      <div class="q-opts">
+        <label><input type="radio" name="q3" value="1"> Yes (1 pt)</label>
+        <label><input type="radio" name="q3" value="0"> No (0 pts)</label>
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p>4. Financial Records &amp; Pitch Summary: Can you share 3–6 months of bank/EcoCash statements, management accounts, or a business plan under NDA?</p>
+      <div class="q-opts">
+        <label><input type="radio" name="q4" value="1"> Yes (1 pt)</label>
+        <label><input type="radio" name="q4" value="0"> No (0 pts)</label>
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p>5. Finder's Fee Agreement: Do you agree to sign Crescent Business Hub's NCNDA (3%–5% success fee in USD only upon funds clearing) before introductions?</p>
+      <div class="q-opts">
+        <label><input type="radio" name="q5" value="1"> Yes (1 pt)</label>
+        <label><input type="radio" name="q5" value="0"> No (0 pts)</label>
+      </div>
+    </div>
+
+    <button class="btn" style="width:100%;" onclick="evaluateQuiz()">Calculate My Score</button>
+
+    <div id="quizResult" class="result-box"></div>
+  </div>
+</div>
+
+<!-- PIN-PROTECTED FOUNDER ADMIN PANEL -->
+<div id="adminModal" class="modal-bg">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>Founder Deal Room Admin</h3>
+      <button class="btn sm dark" onclick="closeAdmin()">Close</button>
+    </div>
+
+    <div id="pinGate">
+      <p style="font-size:14px;color:var(--muted);margin-bottom:10px;">Enter your 4-digit founder PIN to manage deals:</p>
+      <input type="password" id="pinInput" placeholder="Enter PIN" maxlength="8">
+      <button class="btn" onclick="checkPin()">Unlock Admin Panel</button>
+    </div>
+
+    <div id="adminPanel" style="display:none;">
+      <label style="font-size:12px;font-weight:bold;">Deal Code &amp; Sector</label>
+      <input type="text" id="dSector" placeholder="e.g. CBH-04 • Commercial Horticulture">
+      <label style="font-size:12px;font-weight:bold;">Headline Title (Blind - No Company Name)</label>
+      <input type="text" id="dTitle" placeholder="e.g. Harare Greenhouse Expansion with Offtake">
+      <label style="font-size:12px;font-weight:bold;">Target Raise (USD)</label>
+      <input type="text" id="dRaise" placeholder="e.g. $25,000 USD">
+      <label style="font-size:12px;font-weight:bold;">Deal Type</label>
+      <select id="dType">
+        <option>Equity / Joint Venture</option>
+        <option>Revenue Share / Debt</option>
+        <option>Offtake / Supply Financing</option>
+        <option>IP / Licensing</option>
+      </select>
+      <label style="font-size:12px;font-weight:bold;">Short Summary (2 sentences max)</label>
+      <textarea id="dSummary" rows="2" placeholder="Operating 2-hectare farm with signed supermarket supply orders seeking drip irrigation capital."></textarea>
+      <button class="btn" onclick="addDeal()">+ Add to Deal Room</button>
+
+      <hr style="margin:20px 0;border:0;border-top:1px solid #E2E8F0;">
+      <h4 style="font-size:14px;margin-bottom:10px;">Active Deals</h4>
+      <div id="adminList"></div>
+    </div>
+  </div>
+</div>
+
 <script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
-function closeMenu() {
-  document.getElementById("navigation").classList.remove("open");
-}
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+  const ADMIN_PIN = "2026"; // Change this PIN anytime
+  const FOUNDER_TALLY_URL = "https://tally.so";
 
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calbre Financial | Capital. Strategy. Ownership.</title>
-<meta name="description" content="Calbre Financial is a proposed investment and business finance company focused on businesses, ventures, intellectual property and strategic opportunities.">
+  const defaultDeals = [
+    {
+      sector: "CBH-01 • Agribusiness",
+      title: "Commercial Horticulture & Export Packhouse",
+      raise: "$35,000 USD",
+      type: "Joint Venture / Revenue Share",
+      summary: "Operating farm outside Harare with existing retail offtake agreements seeking working capital to scale irrigated production."
+    },
+    {
+      sector: "CBH-02 • Operating SME",
+      title: "Solar & Backup Power Distribution Expansion",
+      raise: "$20,000 USD",
+      type: "Inventory Financing",
+      summary: "Established Harare energy supplier with confirmed corporate installation pipeline seeking bulk lithium battery stock financing."
+    }
+  ];
 
-<style>
-:root {
-  --navy:#101D32;
-  --navy2:#192B45;
-  --gold:#C5A66B;
-  --cream:#F5F3ED;
-  --white:#FFFFFF;
-  --muted:#AEB9C8;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--navy);
-  line-height:1.6;
-}
-header {
-  background:var(--navy);
-  color:white;
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:10;
-  border-bottom:1px solid #34445b;
-}
-.logo {
-  font-size:23px;
-  font-weight:800;
-  letter-spacing:3px;
-}
-.logo span {
-  display:block;
-  font-size:10px;
-  color:var(--gold);
-  letter-spacing:5px;
-  font-weight:normal;
-}
-nav {display:flex;gap:22px}
-nav a {
-  color:white;
-  text-decoration:none;
-  font-size:13px;
-}
-nav a:hover {color:var(--gold)}
-.menu {
-  display:none;
-  background:none;
-  color:white;
-  border:0;
-  font-size:25px;
-}
-.hero {
-  min-height:570px;
-  padding:100px 8%;
-  background:linear-gradient(115deg,#101D32,#263C59);
-  color:white;
-  display:flex;
-  align-items:center;
-}
-.hero-content {max-width:750px}
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:12px;
-  font-weight:bold;
-}
-h1 {
-  font-family:Georgia,serif;
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.08;
-  margin:25px 0;
-  font-weight:normal;
-}
-.hero p {
-  max-width:600px;
-  color:#D1D9E4;
-  font-size:17px;
-  margin-bottom:30px;
-}
-.btn {
-  display:inline-block;
-  padding:14px 24px;
-  background:var(--gold);
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
-  font-size:13px;
-  border:1px solid var(--gold);
-}
-.btn.outline {
-  background:transparent;
-  color:white;
-  margin-left:10px;
-}
-section {padding:85px 8%}
-.section-heading {
-  max-width:700px;
-  margin-bottom:40px;
-}
-.section-heading h2 {
-  font-family:Georgia,serif;
-  font-size:38px;
-  font-weight:normal;
-  margin:12px 0;
-}
-.section-heading p {color:#657184}
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
-}
-.about-panel {
-  background:var(--navy);
-  color:white;
-  padding:40px;
-  min-height:300px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-.about-panel h3 {
-  color:var(--gold);
-  font-family:Georgia,serif;
-  font-size:29px;
-  margin-bottom:15px;
-  font-weight:normal;
-}
-.about-copy p {margin:15px 0;color:#566275}
-.services {background:#EAE8E0}
-.cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.card {
-  background:white;
-  padding:30px 25px;
-  border-top:3px solid var(--gold);
-  min-height:225px;
-}
-.card .number {
-  color:var(--gold);
-  font-size:13px;
-  letter-spacing:2px;
-}
-.card h3 {margin:16px 0;font-size:19px}
-.card p {font-size:14px;color:#657184}
-.approach {
-  background:var(--navy);
-  color:white;
-}
-.approach .section-heading p {color:var(--muted)}
-.steps {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
-.step {
-  padding:25px;
-  border-left:1px solid var(--gold);
-}
-.step h3 {color:var(--gold);margin-bottom:10px}
-.step p {font-size:14px;color:#C2CBD7}
-.opportunities {background:white}
-.demo {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.demo-card {
-  padding:28px;
-  background:var(--cream);
-  border:1px solid #E2DFD5;
-}
-.demo-card small {
-  color:#987C48;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-.demo-card h3 {margin:14px 0}
-.demo-card p {font-size:14px;color:#657184}
-.contact {
-  background:#EAE8E0;
-}
-.contact-inner {
-  max-width:750px;
-}
-.contact-inner p {color:#657184;margin:15px 0 25px}
-.contact a {color:var(--navy)}
-footer {
-  background:#0B1525;
-  color:#AEB9C8;
-  padding:45px 8%;
-  font-size:12px;
-}
-.footer-top {
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
-  margin-bottom:25px;
-}
-.footer-brand {color:white;font-size:20px;letter-spacing:3px}
-.disclaimer {
-  border-top:1px solid #34445b;
-  padding-top:20px;
-  margin-top:20px;
-  max-width:900px;
-}
-@media(max-width:750px) {
-  nav {
-    display:none;
-    position:absolute;
-    top:65px;
-    left:0;
-    right:0;
-    padding:25px;
-    background:var(--navy);
-    flex-direction:column;
+  let deals = JSON.parse(localStorage.getItem("cbh_deals")) || defaultDeals;
+
+  function renderDeals() {
+    const grid = document.getElementById("dealGrid");
+    const list = document.getElementById("adminList");
+    grid.innerHTML = "";
+    list.innerHTML = "";
+    deals.forEach((d, i) => {
+      grid.innerHTML += `
+        <div class="card">
+          <div>
+            <small>${d.sector}</small>
+            <h3>${d.title}</h3>
+            <p>${d.summary}</p>
+          </div>
+          <div>
+            <div class="deal-meta"><span>Raise: ${d.raise}</span><span>${d.type}</span></div>
+            <a class="btn sm dark" href="https://tally.so" target="_blank" style="width:100%;text-align:center;">Request Full Brief</a>
+          </div>
+        </div>`;
+      list.innerHTML += `
+        <div class="admin-item">
+          <div><strong>${d.sector}</strong>: ${d.title} (${d.raise})</div>
+          <button class="btn sm" style="background:#EF4444;color:white;border-color:#EF4444;" onclick="delDeal(${i})">Delete</button>
+        </div>`;
+    });
   }
-  nav.open {display:flex}
-  .menu {display:block}
-  .about,.cards,.steps,.demo {grid-template-columns:1fr}
-  section {padding:65px 7%}
-  .hero {padding:85px 7%;min-height:520px}
-  .btn.outline {margin:12px 0 0}
-  .section-heading h2 {font-size:32px}
-}
-</style>
-</head>
 
-<body>
+  /* Quiz Functions */
+  function openQuiz() { document.getElementById("quizModal").style.display = "block"; }
+  function closeQuiz() { document.getElementById("quizModal").style.display = "none"; }
 
-<header>
-  <div class="logo">
-    CALBRE
-    <span>FINANCIAL</span>
-  </div>
-  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navigation">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#focus" onclick="closeMenu()">Our Focus</a>
-    <a href="#approach" onclick="closeMenu()">Our Approach</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
-  </nav>
-</header>
+  function evaluateQuiz() {
+    const biz = document.getElementById("qBiz").value.trim();
+    const amount = document.getElementById("qAmount").value.trim();
+    if (!biz || !amount) { alert("Please enter your Business/Project Name and Capital Requested."); return; }
 
-<main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">CALBRE FINANCIAL</div>
-    <h1>Capital for what comes next.</h1>
-    <p>
-      A vision for a financial company built around identifying
-      opportunities, supporting ambitious ideas and acquiring
-      valuable business assets.
-    </p>
-    <a class="btn" href="#about">Discover Calbre</a>
-    <a class="btn outline" href="#focus">Explore Our Focus</a>
-  </div>
-</section>
+    let score = 0;
+    for (let i = 1; i <= 5; i++) {
+      const selected = document.querySelector(`input[name="q${i}"]:checked`);
+      if (!selected) { alert(`Please answer Question ${i} before calculating your score.`); return; }
+      score += parseInt(selected.value, 10);
+    }
 
-<section id="about">
-  <div class="about">
-    <div class="about-copy">
-      <div class="eyebrow">WHO WE ARE</div>
-      <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-        Beyond traditional finance.
-      </h2>
-      <p>
-        Calbre Financial is a proposed investment and business
-        finance company designed to connect capital with
-        commercially promising opportunities.
-      </p>
-      <p>
-        Our long-term vision is to participate in the growth
-        of businesses, support innovation, acquire intellectual
-        property rights and build a diversified portfolio
-        of valuable assets.
-      </p>
-    </div>
-    <div class="about-panel">
-      <h3>Our philosophy</h3>
-      <p>
-        We believe that capital should do more than change hands.
-        It should help create businesses, develop ideas,
-        unlock value and build lasting ownership.
-      </p>
-    </div>
-  </div>
-</section>
+    const resBox = document.getElementById("quizResult");
+    resBox.style.display = "block";
 
-<section class="services" id="focus">
-  <div class="section-heading">
-    <div class="eyebrow">OUR AREAS OF INTEREST</div>
-    <h2>A broad investment vision.</h2>
-    <p>
-      Our proposed business model spans several areas of
-      business finance, ownership and intellectual property.
-    </p>
-  </div>
-
-  <div class="cards">
-    <article class="card">
-      <div class="number">01 / CAPITAL</div>
-      <h3>Business Financing</h3>
-      <p>Providing structured funding solutions to qualifying businesses and commercial projects.</p>
-    </article>
-    <article class="card">
-      <div class="number">02 / INNOVATION</div>
-      <h3>Ventures & Startups</h3>
-      <p>Exploring opportunities in emerging companies, inventions and innovative business ideas.</p>
-    </article>
-    <article class="card">
-      <div class="number">03 / OWNERSHIP</div>
-      <h3>Equity Investments</h3>
-      <p>Building ownership interests in businesses with long-term growth potential.</p>
-    </article>
-    <article class="card">
-      <div class="number">04 / INTELLECTUAL PROPERTY</div>
-      <h3>Royalties & Rights</h3>
-      <p>Exploring acquisitions of royalty streams, licensing rights and intellectual property.</p>
-    </article>
-    <article class="card">
-      <div class="number">05 / ENTERTAINMENT</div>
-      <h3>Film & Media Finance</h3>
-      <p>Exploring financing opportunities in films, entertainment and creative productions.</p>
-    </article>
-    <article class="card">
-      <div class="number">06 / ASSETS</div>
-      <h3>Strategic Acquisitions</h3>
-      <p>Identifying businesses and assets that could contribute to a diversified portfolio.</p>
-    </article>
-  </div>
-</section>
-
-<section class="approach" id="approach">
-  <div class="section-heading">
-    <div class="eyebrow">OUR APPROACH</div>
-    <h2>From opportunity to ownership.</h2>
-    <p>
-      A disciplined approach to evaluating and developing
-      potential business opportunities.
-    </p>
-  </div>
-  <div class="steps">
-    <div class="step">
-      <h3>01. Identify</h3>
-      <p>Discover businesses, projects, ideas and assets with commercial potential.</p>
-    </div>
-    <div class="step">
-      <h3>02. Evaluate</h3>
-      <p>Assess the opportunity, financial model, risks and potential value.</p>
-    </div>
-    <div class="step">
-      <h3>03. Participate</h3>
-      <p>Explore appropriate financing, partnerships, acquisitions or ownership structures.</p>
-    </div>
-  </div>
-</section>
-
-<section class="opportunities" id="opportunities">
-  <div class="section-heading">
-    <div class="eyebrow">ILLUSTRATIVE PORTFOLIO</div>
-    <h2>Areas we may explore.</h2>
-    <p>These are fictional examples for website demonstration purposes, not live investment opportunities.</p>
-  </div>
-  <div class="demo">
-    <article class="demo-card">
-      <small>DEMO PROJECT 01</small>
-      <h3>Agricultural Enterprise</h3>
-      <p>A hypothetical opportunity involving agricultural production, processing and distribution.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 02</small>
-      <h3>Technology Venture</h3>
-      <p>A hypothetical early-stage technology company developing a commercial product.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 03</small>
-      <h3>Creative Rights</h3>
-      <p>A hypothetical intellectual property acquisition and licensing opportunity.</p>
-    </article>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="contact-inner">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-      Let's explore possibilities.
-    </h2>
-    <p>
-      Calbre Financial is currently a developing business concept.
-      This website is a demonstration of its proposed identity
-      and direction. No investment applications or funding
-      commitments are currently being accepted.
-    </p>
-    <a class="btn" href="mailto:info@calbre.example">Contact information coming soon</a>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand">CALBRE</div>
-      <div style="color:#C5A66B;letter-spacing:4px;font-size:10px">FINANCIAL</div>
-    </div>
-    <div>Capital. Strategy. Ownership.</div>
-  </div>
-  <div class="disclaimer">
-    <strong>Important notice:</strong>
-    Calbre Financial is a proposed business concept and
-    is not represented as a licensed financial institution,
-    investment manager or securities dealer. This website
-    is for informational and demonstration purposes only.
-    Nothing on this website constitutes an offer to sell
-    securities, an invitation to invest, financial advice
-    or a promise of returns. Any future regulated activities
-    will be subject to applicable laws, authorisations
-    and regulatory requirements.
-  </div>
-  <p style="margin-top:22px">© <span id="year"></span> Calbre Financial. All rights reserved.</p>
-</footer>
-
-<script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
-function closeMenu() {
-  document.getElementById("navigation").classList.remove("open");
-}
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calbre Financial | Capital. Strategy. Ownership.</title>
-<meta name="description" content="Calbre Financial is a proposed investment and business finance company focused on businesses, ventures, intellectual property and strategic opportunities.">
-
-<style>
-:root {
-  --navy:#101D32;
-  --navy2:#192B45;
-  --gold:#C5A66B;
-  --cream:#F5F3ED;
-  --white:#FFFFFF;
-  --muted:#AEB9C8;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--navy);
-  line-height:1.6;
-}
-header {
-  background:var(--navy);
-  color:white;
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:10;
-  border-bottom:1px solid #34445b;
-}
-.logo {
-  font-size:23px;
-  font-weight:800;
-  letter-spacing:3px;
-}
-.logo span {
-  display:block;
-  font-size:10px;
-  color:var(--gold);
-  letter-spacing:5px;
-  font-weight:normal;
-}
-nav {display:flex;gap:22px}
-nav a {
-  color:white;
-  text-decoration:none;
-  font-size:13px;
-}
-nav a:hover {color:var(--gold)}
-.menu {
-  display:none;
-  background:none;
-  color:white;
-  border:0;
-  font-size:25px;
-}
-.hero {
-  min-height:570px;
-  padding:100px 8%;
-  background:linear-gradient(115deg,#101D32,#263C59);
-  color:white;
-  display:flex;
-  align-items:center;
-}
-.hero-content {max-width:750px}
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:12px;
-  font-weight:bold;
-}
-h1 {
-  font-family:Georgia,serif;
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.08;
-  margin:25px 0;
-  font-weight:normal;
-}
-.hero p {
-  max-width:600px;
-  color:#D1D9E4;
-  font-size:17px;
-  margin-bottom:30px;
-}
-.btn {
-  display:inline-block;
-  padding:14px 24px;
-  background:var(--gold);
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
-  font-size:13px;
-  border:1px solid var(--gold);
-}
-.btn.outline {
-  background:transparent;
-  color:white;
-  margin-left:10px;
-}
-section {padding:85px 8%}
-.section-heading {
-  max-width:700px;
-  margin-bottom:40px;
-}
-.section-heading h2 {
-  font-family:Georgia,serif;
-  font-size:38px;
-  font-weight:normal;
-  margin:12px 0;
-}
-.section-heading p {color:#657184}
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
-}
-.about-panel {
-  background:var(--navy);
-  color:white;
-  padding:40px;
-  min-height:300px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-.about-panel h3 {
-  color:var(--gold);
-  font-family:Georgia,serif;
-  font-size:29px;
-  margin-bottom:15px;
-  font-weight:normal;
-}
-.about-copy p {margin:15px 0;color:#566275}
-.services {background:#EAE8E0}
-.cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.card {
-  background:white;
-  padding:30px 25px;
-  border-top:3px solid var(--gold);
-  min-height:225px;
-}
-.card .number {
-  color:var(--gold);
-  font-size:13px;
-  letter-spacing:2px;
-}
-.card h3 {margin:16px 0;font-size:19px}
-.card p {font-size:14px;color:#657184}
-.approach {
-  background:var(--navy);
-  color:white;
-}
-.approach .section-heading p {color:var(--muted)}
-.steps {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
-.step {
-  padding:25px;
-  border-left:1px solid var(--gold);
-}
-.step h3 {color:var(--gold);margin-bottom:10px}
-.step p {font-size:14px;color:#C2CBD7}
-.opportunities {background:white}
-.demo {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.demo-card {
-  padding:28px;
-  background:var(--cream);
-  border:1px solid #E2DFD5;
-}
-.demo-card small {
-  color:#987C48;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-.demo-card h3 {margin:14px 0}
-.demo-card p {font-size:14px;color:#657184}
-.contact {
-  background:#EAE8E0;
-}
-.contact-inner {
-  max-width:750px;
-}
-.contact-inner p {color:#657184;margin:15px 0 25px}
-.contact a {color:var(--navy)}
-footer {
-  background:#0B1525;
-  color:#AEB9C8;
-  padding:45px 8%;
-  font-size:12px;
-}
-.footer-top {
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
-  margin-bottom:25px;
-}
-.footer-brand {color:white;font-size:20px;letter-spacing:3px}
-.disclaimer {
-  border-top:1px solid #34445b;
-  padding-top:20px;
-  margin-top:20px;
-  max-width:900px;
-}
-@media(max-width:750px) {
-  nav {
-    display:none;
-    position:absolute;
-    top:65px;
-    left:0;
-    right:0;
-    padding:25px;
-    background:var(--navy);
-    flex-direction:column;
+    if (score >= 4) {
+      const summaryText = `Crescent Business Hub Pre-Qualification\nProject: ${biz}\nCapital Requested: ${amount}\nReadiness Score: ${score}/5 (PASSED)`;
+      resBox.className = "result-box result-pass";
+      resBox.innerHTML = `
+        <strong>Score: ${score} / 5 — Congratulations, ${biz} Passed!</strong>
+        <p style="margin:8px 0 12px;">Your project meets Crescent Business Hub's investor introduction criteria. Click below to complete your full deal submission form.</p>
+        <div class="cta-group">
+          <a class="btn" href="${FOUNDER_TALLY_URL}" target="_blank">Complete Full Application &rarr;</a>
+          <button class="btn dark sm" onclick="copyScore('${summaryText.replace(/\n/g, "\\n")}')">Copy Score Summary</button>
+        </div>
+      `;
+    } else {
+      resBox.className = "result-box result-fail";
+      resBox.innerHTML = `
+        <strong>Score: ${score} / 5 — Not Yet Ready for Investor Introductions</strong>
+        <p style="margin-top:6px;">Crescent Business Hub requires a minimum score of <strong>4 / 5</strong> before presenting ventures to private investors. Please strengthen the areas marked "No" above (such as company registration, traction/offtake proof, or financial records) and reapply once ready.</p>
+      `;
+    }
   }
-  nav.open {display:flex}
-  .menu {display:block}
-  .about,.cards,.steps,.demo {grid-template-columns:1fr}
-  section {padding:65px 7%}
-  .hero {padding:85px 7%;min-height:520px}
-  .btn.outline {margin:12px 0 0}
-  .section-heading h2 {font-size:32px}
-}
-</style>
-</head>
 
-<body>
-
-<header>
-  <div class="logo">
-    CALBRE
-    <span>FINANCIAL</span>
-  </div>
-  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navigation">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#focus" onclick="closeMenu()">Our Focus</a>
-    <a href="#approach" onclick="closeMenu()">Our Approach</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
-  </nav>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">CALBRE FINANCIAL</div>
-    <h1>Capital for what comes next.</h1>
-    <p>
-      A vision for a financial company built around identifying
-      opportunities, supporting ambitious ideas and acquiring
-      valuable business assets.
-    </p>
-    <a class="btn" href="#about">Discover Calbre</a>
-    <a class="btn outline" href="#focus">Explore Our Focus</a>
-  </div>
-</section>
-
-<section id="about">
-  <div class="about">
-    <div class="about-copy">
-      <div class="eyebrow">WHO WE ARE</div>
-      <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-        Beyond traditional finance.
-      </h2>
-      <p>
-        Calbre Financial is a proposed investment and business
-        finance company designed to connect capital with
-        commercially promising opportunities.
-      </p>
-      <p>
-        Our long-term vision is to participate in the growth
-        of businesses, support innovation, acquire intellectual
-        property rights and build a diversified portfolio
-        of valuable assets.
-      </p>
-    </div>
-    <div class="about-panel">
-      <h3>Our philosophy</h3>
-      <p>
-        We believe that capital should do more than change hands.
-        It should help create businesses, develop ideas,
-        unlock value and build lasting ownership.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="services" id="focus">
-  <div class="section-heading">
-    <div class="eyebrow">OUR AREAS OF INTEREST</div>
-    <h2>A broad investment vision.</h2>
-    <p>
-      Our proposed business model spans several areas of
-      business finance, ownership and intellectual property.
-    </p>
-  </div>
-
-  <div class="cards">
-    <article class="card">
-      <div class="number">01 / CAPITAL</div>
-      <h3>Business Financing</h3>
-      <p>Providing structured funding solutions to qualifying businesses and commercial projects.</p>
-    </article>
-    <article class="card">
-      <div class="number">02 / INNOVATION</div>
-      <h3>Ventures & Startups</h3>
-      <p>Exploring opportunities in emerging companies, inventions and innovative business ideas.</p>
-    </article>
-    <article class="card">
-      <div class="number">03 / OWNERSHIP</div>
-      <h3>Equity Investments</h3>
-      <p>Building ownership interests in businesses with long-term growth potential.</p>
-    </article>
-    <article class="card">
-      <div class="number">04 / INTELLECTUAL PROPERTY</div>
-      <h3>Royalties & Rights</h3>
-      <p>Exploring acquisitions of royalty streams, licensing rights and intellectual property.</p>
-    </article>
-    <article class="card">
-      <div class="number">05 / ENTERTAINMENT</div>
-      <h3>Film & Media Finance</h3>
-      <p>Exploring financing opportunities in films, entertainment and creative productions.</p>
-    </article>
-    <article class="card">
-      <div class="number">06 / ASSETS</div>
-      <h3>Strategic Acquisitions</h3>
-      <p>Identifying businesses and assets that could contribute to a diversified portfolio.</p>
-    </article>
-  </div>
-</section>
-
-<section class="approach" id="approach">
-  <div class="section-heading">
-    <div class="eyebrow">OUR APPROACH</div>
-    <h2>From opportunity to ownership.</h2>
-    <p>
-      A disciplined approach to evaluating and developing
-      potential business opportunities.
-    </p>
-  </div>
-  <div class="steps">
-    <div class="step">
-      <h3>01. Identify</h3>
-      <p>Discover businesses, projects, ideas and assets with commercial potential.</p>
-    </div>
-    <div class="step">
-      <h3>02. Evaluate</h3>
-      <p>Assess the opportunity, financial model, risks and potential value.</p>
-    </div>
-    <div class="step">
-      <h3>03. Participate</h3>
-      <p>Explore appropriate financing, partnerships, acquisitions or ownership structures.</p>
-    </div>
-  </div>
-</section>
-
-<section class="opportunities" id="opportunities">
-  <div class="section-heading">
-    <div class="eyebrow">ILLUSTRATIVE PORTFOLIO</div>
-    <h2>Areas we may explore.</h2>
-    <p>These are fictional examples for website demonstration purposes, not live investment opportunities.</p>
-  </div>
-  <div class="demo">
-    <article class="demo-card">
-      <small>DEMO PROJECT 01</small>
-      <h3>Agricultural Enterprise</h3>
-      <p>A hypothetical opportunity involving agricultural production, processing and distribution.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 02</small>
-      <h3>Technology Venture</h3>
-      <p>A hypothetical early-stage technology company developing a commercial product.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 03</small>
-      <h3>Creative Rights</h3>
-      <p>A hypothetical intellectual property acquisition and licensing opportunity.</p>
-    </article>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="contact-inner">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-      Let's explore possibilities.
-    </h2>
-    <p>
-      Calbre Financial is currently a developing business concept.
-      This website is a demonstration of its proposed identity
-      and direction. No investment applications or funding
-      commitments are currently being accepted.
-    </p>
-    <a class="btn" href="mailto:info@calbre.example">Contact information coming soon</a>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand">CALBRE</div>
-      <div style="color:#C5A66B;letter-spacing:4px;font-size:10px">FINANCIAL</div>
-    </div>
-    <div>Capital. Strategy. Ownership.</div>
-  </div>
-  <div class="disclaimer">
-    <strong>Important notice:</strong>
-    Calbre Financial is a proposed business concept and
-    is not represented as a licensed financial institution,
-    investment manager or securities dealer. This website
-    is for informational and demonstration purposes only.
-    Nothing on this website constitutes an offer to sell
-    securities, an invitation to invest, financial advice
-    or a promise of returns. Any future regulated activities
-    will be subject to applicable laws, authorisations
-    and regulatory requirements.
-  </div>
-  <p style="margin-top:22px">© <span id="year"></span> Calbre Financial. All rights reserved.</p>
-</footer>
-
-<script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
-function closeMenu() {
-  document.getElementById("navigation").classList.remove("open");
-}
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calbre Financial | Capital. Strategy. Ownership.</title>
-<meta name="description" content="Calbre Financial is a proposed investment and business finance company focused on businesses, ventures, intellectual property and strategic opportunities.">
-
-<style>
-:root {
-  --navy:#101D32;
-  --navy2:#192B45;
-  --gold:#C5A66B;
-  --cream:#F5F3ED;
-  --white:#FFFFFF;
-  --muted:#AEB9C8;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--navy);
-  line-height:1.6;
-}
-header {
-  background:var(--navy);
-  color:white;
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:10;
-  border-bottom:1px solid #34445b;
-}
-.logo {
-  font-size:23px;
-  font-weight:800;
-  letter-spacing:3px;
-}
-.logo span {
-  display:block;
-  font-size:10px;
-  color:var(--gold);
-  letter-spacing:5px;
-  font-weight:normal;
-}
-nav {display:flex;gap:22px}
-nav a {
-  color:white;
-  text-decoration:none;
-  font-size:13px;
-}
-nav a:hover {color:var(--gold)}
-.menu {
-  display:none;
-  background:none;
-  color:white;
-  border:0;
-  font-size:25px;
-}
-.hero {
-  min-height:570px;
-  padding:100px 8%;
-  background:linear-gradient(115deg,#101D32,#263C59);
-  color:white;
-  display:flex;
-  align-items:center;
-}
-.hero-content {max-width:750px}
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:12px;
-  font-weight:bold;
-}
-h1 {
-  font-family:Georgia,serif;
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.08;
-  margin:25px 0;
-  font-weight:normal;
-}
-.hero p {
-  max-width:600px;
-  color:#D1D9E4;
-  font-size:17px;
-  margin-bottom:30px;
-}
-.btn {
-  display:inline-block;
-  padding:14px 24px;
-  background:var(--gold);
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
-  font-size:13px;
-  border:1px solid var(--gold);
-}
-.btn.outline {
-  background:transparent;
-  color:white;
-  margin-left:10px;
-}
-section {padding:85px 8%}
-.section-heading {
-  max-width:700px;
-  margin-bottom:40px;
-}
-.section-heading h2 {
-  font-family:Georgia,serif;
-  font-size:38px;
-  font-weight:normal;
-  margin:12px 0;
-}
-.section-heading p {color:#657184}
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
-}
-.about-panel {
-  background:var(--navy);
-  color:white;
-  padding:40px;
-  min-height:300px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-.about-panel h3 {
-  color:var(--gold);
-  font-family:Georgia,serif;
-  font-size:29px;
-  margin-bottom:15px;
-  font-weight:normal;
-}
-.about-copy p {margin:15px 0;color:#566275}
-.services {background:#EAE8E0}
-.cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.card {
-  background:white;
-  padding:30px 25px;
-  border-top:3px solid var(--gold);
-  min-height:225px;
-}
-.card .number {
-  color:var(--gold);
-  font-size:13px;
-  letter-spacing:2px;
-}
-.card h3 {margin:16px 0;font-size:19px}
-.card p {font-size:14px;color:#657184}
-.approach {
-  background:var(--navy);
-  color:white;
-}
-.approach .section-heading p {color:var(--muted)}
-.steps {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
-.step {
-  padding:25px;
-  border-left:1px solid var(--gold);
-}
-.step h3 {color:var(--gold);margin-bottom:10px}
-.step p {font-size:14px;color:#C2CBD7}
-.opportunities {background:white}
-.demo {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.demo-card {
-  padding:28px;
-  background:var(--cream);
-  border:1px solid #E2DFD5;
-}
-.demo-card small {
-  color:#987C48;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-.demo-card h3 {margin:14px 0}
-.demo-card p {font-size:14px;color:#657184}
-.contact {
-  background:#EAE8E0;
-}
-.contact-inner {
-  max-width:750px;
-}
-.contact-inner p {color:#657184;margin:15px 0 25px}
-.contact a {color:var(--navy)}
-footer {
-  background:#0B1525;
-  color:#AEB9C8;
-  padding:45px 8%;
-  font-size:12px;
-}
-.footer-top {
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
-  margin-bottom:25px;
-}
-.footer-brand {color:white;font-size:20px;letter-spacing:3px}
-.disclaimer {
-  border-top:1px solid #34445b;
-  padding-top:20px;
-  margin-top:20px;
-  max-width:900px;
-}
-@media(max-width:750px) {
-  nav {
-    display:none;
-    position:absolute;
-    top:65px;
-    left:0;
-    right:0;
-    padding:25px;
-    background:var(--navy);
-    flex-direction:column;
+  function copyScore(text) {
+    navigator.clipboard.writeText(text);
+    alert("Score summary copied! Paste it in your Tally form or WhatsApp message.");
   }
-  nav.open {display:flex}
-  .menu {display:block}
-  .about,.cards,.steps,.demo {grid-template-columns:1fr}
-  section {padding:65px 7%}
-  .hero {padding:85px 7%;min-height:520px}
-  .btn.outline {margin:12px 0 0}
-  .section-heading h2 {font-size:32px}
-}
-</style>
-</head>
 
-<body>
-
-<header>
-  <div class="logo">
-    CALBRE
-    <span>FINANCIAL</span>
-  </div>
-  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navigation">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#focus" onclick="closeMenu()">Our Focus</a>
-    <a href="#approach" onclick="closeMenu()">Our Approach</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
-  </nav>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">CALBRE FINANCIAL</div>
-    <h1>Capital for what comes next.</h1>
-    <p>
-      A vision for a financial company built around identifying
-      opportunities, supporting ambitious ideas and acquiring
-      valuable business assets.
-    </p>
-    <a class="btn" href="#about">Discover Calbre</a>
-    <a class="btn outline" href="#focus">Explore Our Focus</a>
-  </div>
-</section>
-
-<section id="about">
-  <div class="about">
-    <div class="about-copy">
-      <div class="eyebrow">WHO WE ARE</div>
-      <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-        Beyond traditional finance.
-      </h2>
-      <p>
-        Calbre Financial is a proposed investment and business
-        finance company designed to connect capital with
-        commercially promising opportunities.
-      </p>
-      <p>
-        Our long-term vision is to participate in the growth
-        of businesses, support innovation, acquire intellectual
-        property rights and build a diversified portfolio
-        of valuable assets.
-      </p>
-    </div>
-    <div class="about-panel">
-      <h3>Our philosophy</h3>
-      <p>
-        We believe that capital should do more than change hands.
-        It should help create businesses, develop ideas,
-        unlock value and build lasting ownership.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="services" id="focus">
-  <div class="section-heading">
-    <div class="eyebrow">OUR AREAS OF INTEREST</div>
-    <h2>A broad investment vision.</h2>
-    <p>
-      Our proposed business model spans several areas of
-      business finance, ownership and intellectual property.
-    </p>
-  </div>
-
-  <div class="cards">
-    <article class="card">
-      <div class="number">01 / CAPITAL</div>
-      <h3>Business Financing</h3>
-      <p>Providing structured funding solutions to qualifying businesses and commercial projects.</p>
-    </article>
-    <article class="card">
-      <div class="number">02 / INNOVATION</div>
-      <h3>Ventures & Startups</h3>
-      <p>Exploring opportunities in emerging companies, inventions and innovative business ideas.</p>
-    </article>
-    <article class="card">
-      <div class="number">03 / OWNERSHIP</div>
-      <h3>Equity Investments</h3>
-      <p>Building ownership interests in businesses with long-term growth potential.</p>
-    </article>
-    <article class="card">
-      <div class="number">04 / INTELLECTUAL PROPERTY</div>
-      <h3>Royalties & Rights</h3>
-      <p>Exploring acquisitions of royalty streams, licensing rights and intellectual property.</p>
-    </article>
-    <article class="card">
-      <div class="number">05 / ENTERTAINMENT</div>
-      <h3>Film & Media Finance</h3>
-      <p>Exploring financing opportunities in films, entertainment and creative productions.</p>
-    </article>
-    <article class="card">
-      <div class="number">06 / ASSETS</div>
-      <h3>Strategic Acquisitions</h3>
-      <p>Identifying businesses and assets that could contribute to a diversified portfolio.</p>
-    </article>
-  </div>
-</section>
-
-<section class="approach" id="approach">
-  <div class="section-heading">
-    <div class="eyebrow">OUR APPROACH</div>
-    <h2>From opportunity to ownership.</h2>
-    <p>
-      A disciplined approach to evaluating and developing
-      potential business opportunities.
-    </p>
-  </div>
-  <div class="steps">
-    <div class="step">
-      <h3>01. Identify</h3>
-      <p>Discover businesses, projects, ideas and assets with commercial potential.</p>
-    </div>
-    <div class="step">
-      <h3>02. Evaluate</h3>
-      <p>Assess the opportunity, financial model, risks and potential value.</p>
-    </div>
-    <div class="step">
-      <h3>03. Participate</h3>
-      <p>Explore appropriate financing, partnerships, acquisitions or ownership structures.</p>
-    </div>
-  </div>
-</section>
-
-<section class="opportunities" id="opportunities">
-  <div class="section-heading">
-    <div class="eyebrow">ILLUSTRATIVE PORTFOLIO</div>
-    <h2>Areas we may explore.</h2>
-    <p>These are fictional examples for website demonstration purposes, not live investment opportunities.</p>
-  </div>
-  <div class="demo">
-    <article class="demo-card">
-      <small>DEMO PROJECT 01</small>
-      <h3>Agricultural Enterprise</h3>
-      <p>A hypothetical opportunity involving agricultural production, processing and distribution.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 02</small>
-      <h3>Technology Venture</h3>
-      <p>A hypothetical early-stage technology company developing a commercial product.</p>
-    </article>
-    <article class="demo-card">
-      <small>DEMO PROJECT 03</small>
-      <h3>Creative Rights</h3>
-      <p>A hypothetical intellectual property acquisition and licensing opportunity.</p>
-    </article>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="contact-inner">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2 style="font-family:Georgia,serif;font-size:38px;font-weight:normal;margin:15px 0">
-      Let's explore possibilities.
-    </h2>
-    <p>
-      Calbre Financial is currently a developing business concept.
-      This website is a demonstration of its proposed identity
-      and direction. No investment applications or funding
-      commitments are currently being accepted.
-    </p>
-    <a class="btn" href="mailto:info@calbre.example">Contact information coming soon</a>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand">CALBRE</div>
-      <div style="color:#C5A66B;letter-spacing:4px;font-size:10px">FINANCIAL</div>
-    </div>
-    <div>Capital. Strategy. Ownership.</div>
-  </div>
-  <div class="disclaimer">
-    <strong>Important notice:</strong>
-    Calbre Financial is a proposed business concept and
-    is not represented as a licensed financial institution,
-    investment manager or securities dealer. This website
-    is for informational and demonstration purposes only.
-    Nothing on this website constitutes an offer to sell
-    securities, an invitation to invest, financial advice
-    or a promise of returns. Any future regulated activities
-    will be subject to applicable laws, authorisations
-    and regulatory requirements.
-  </div>
-  <p style="margin-top:22px">© <span id="year"></span> Calbre Financial. All rights reserved.</p>
-</footer>
-
-<script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
-function closeMenu() {
-  document.getElementById("navigation").classList.remove("open");
-}
-document.getElementById("year").textContent = new Date().getFullYear();
+  /* Admin Functions */
+  function openAdmin() { document.getElementById("adminModal").style.display = "block"; }
+  function closeAdmin() { document.getElementById("adminModal").style.display = "none"; }
+  function checkPin() {
+    if (document.getElementById("pinInput").value === ADMIN_PIN) {
+      document.getElementById("pinGate").style.display = "none";
+      document.getElementById("adminPanel").style.display = "block";
+    } else { alert("Incorrect PIN"); }
+  }
+  function addDeal() {
+    const sector = document.getElementById("dSector").value.trim();
+    const title = document.getElementById("dTitle").value.trim();
+    const raise = document.getElementById("dRaise").value.trim();
+    const type = document.getElementById("dType").value;
+    const summary = document.getElementById("dSummary").value.trim();
+    if (!sector || !title || !raise) { alert("Please fill in Sector, Title, and Raise."); return; }
+    deals.unshift({ sector, title, raise, type, summary });
+    localStorage.setItem("cbh_deals", JSON.stringify(deals));
+    renderDeals();
+    document.getElementById("dSector").value = "";
+    document.getElementById("dTitle").value = "";
+    document.getElementById("dRaise").value = "";
+    document.getElementById("dSummary").value = "";
+  }
+  function delDeal(idx) {
+    deals.splice(idx, 1);
+    localStorage.setItem("cbh_deals", JSON.stringify(deals));
+    renderDeals();
+  }
+  if (window.location.hash === "#admin") openAdmin();
+  renderDeals();
 </script>
 
 </body>
